@@ -1,6 +1,6 @@
 name: apiverve_randomwords
 description: "Random Word is a random word generator API that selects a random English word from the dictionary on each request. Paid plans add dictionary definitions and ARPABET phonetic pronunciation."
-version: 1.2.6
+version: 1.2.7
 homepage: https://apiverve.com/marketplace/randomwords?utm_source=dart&utm_medium=referral&utm_content=homepage
 repository: https://github.com/apiverve/randomwords-api/tree/main/dart
 
